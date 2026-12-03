@@ -93,8 +93,8 @@ import type {
 } from "./mcp-provider-shapes";
 import { MuseAgentClient } from "./muse-client";
 import { openCodeAgentDefaultsEnv, openCodeUserConfigHasMediaSetup } from "./opencode-agent-defaults";
+import { customEndpointStallMs } from "./fork-runtime-limits";
 import {
-  CUSTOM_ENDPOINT_SILENCE_MS,
   type CustomProviderSource,
   clearedInheritedOpenCodeKeyEnv,
   customProviderSecretValues,
@@ -944,7 +944,7 @@ export const BUILT_IN_PROVIDER_DRIVERS: readonly BuiltInProviderDriver[] = [
             ? {
                 name: endpoint.name,
                 hasCredentials: Boolean(endpoint.apiKey) || endpoint.headers.length > 0,
-                stallMs: CUSTOM_ENDPOINT_SILENCE_MS,
+                stallMs: customEndpointStallMs(),
                 ...(contextWindow === undefined ? {} : { contextWindow }),
               }
             : null;

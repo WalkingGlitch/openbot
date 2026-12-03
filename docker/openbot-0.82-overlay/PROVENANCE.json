@@ -1,0 +1,20 @@
+{
+  "author": "TheWalkingGlitch",
+  "version": "0.82.0",
+  "gitRevision": "109ed8948eda0b4c1cc52838338317af6e3db91e",
+  "image": "ghcr.io/nightly-labs/openbot:0.82.0@sha256:3426c43c1effb7058a262f4dbb099ad2ccc1148454df2cb0494158915703994c",
+  "appImage": "OpenBot-0.82.0-x86_64.AppImage",
+  "appImageSha256": "31dd278130f349b1fc5464a374e5298e89cebf18149c24022c0137a3659f24d4",
+  "asarSha256": "9e7828488db219b437833ca20a2d4ba51b445bde4b7821f597a352a3f991b07f",
+  "bundle": "out/main/index.js",
+  "bundleSha256": "9cd3cecfc2449a00cb1f52ab399dd1a8e01b223b91e45d62f3fde45fef71ae00",
+  "bundleBytes": 22270502,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "marker": "openbot-fork-acp-turn-stall-v2-compaction-v1",
+  "dryRunPatchedBundleSha256": "1256ad9c0b6c40bf8a43e8a840ecea9b43345843072ad746bcc7ea76d814669a",
+  "dryRunPatchedBundleBytes": 22272650,
+  "settings": {
+    "OPENBOT_ACP_TURN_STALL_MS": "0 turns the ACP silence watchdog off. A positive whole number is that many milliseconds.",
+    "OPENBOT_CONTEXT_COMPACTION_THRESHOLD": "Absent is 0.9. Allowed range is 0.55 to 0.98."
+  }
+}
